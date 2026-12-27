@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Umar%20Hassan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Umar%20Hassan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Umar Hassan" />
 </p>
 
 <h3 align="center">Full-Stack Developer · Test Automation · DevOps</h3>
@@ -8,20 +8,12 @@
   Building AI-integrated full-stack apps, writing real test suites for them, and shipping through CI/CD.
 </p>
 
-<div align="center">
-  <a href="https://linkedin.com/in/umar-hassan-ba35b2305" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="25" />
-  </a>
-  <a href="https://instagram.com/chaudhary_umar_hassan_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="25" />
-  </a>
-  <a href="mailto:chumarhassan999@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="25" />
-  </a>
-  <a href="https://github.com/chumarhassan" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&style=for-the-badge" height="25" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/umar-hassan-ba35b2305"><img src="./assets/linkedin.svg" height="25" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/chaudhary_umar_hassan_"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="25" alt="Instagram" /></a>
+  <a href="mailto:chumarhassan999@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="25" alt="Gmail" /></a>
+  <a href="https://github.com/chumarhassan"><img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&style=for-the-badge" height="25" alt="GitHub" /></a>
+</p>
 
 <br>
 
@@ -37,7 +29,7 @@
 ### 🛠️ Languages, Frameworks & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,flutter,dart,python,java,cpp,html,css,tailwind,bootstrap,mysql,firebase,git,github,docker,kubernetes,jenkins,selenium,jest,postman,figma,vscode" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,flutter,dart,python,java,cpp,html,css,tailwind,bootstrap,mysql,firebase,git,github,docker,kubernetes,jenkins,selenium,jest,postman,figma,vscode" alt="React, Next.js, Node.js, Express, MongoDB, Flutter, Dart, Python, Java, C++, HTML, CSS, Tailwind CSS, Bootstrap, MySQL, Firebase, Git, GitHub, Docker, Kubernetes, Jenkins, Selenium, Jest, Postman, Figma and VS Code" />
 </div>
 
 <p align="center"><sub>Also working with: Cypress · Supertest · GitHub Actions · Vercel / Render deployments · OpenAI, Groq & GitHub Models API integrations</sub></p>
@@ -50,11 +42,11 @@
 |---|---|---|
 | 📊 [AgileMate](https://github.com/chumarhassan/AgileMate) | AI-powered tool automating Scrum Master tasks — sprints, tasks, analytics | MERN, OpenAI API |
 | 💰 [FinanceFlow AI](https://github.com/chumarhassan/Finance_Flow_Ai) | Personal finance tracker with AI auto-categorization, insights & in-app AI chatbot | Flutter, Firebase, Groq AI |
-| 🌾 [Smart Agriculture Market Tracker](https://github.com/chumarhassan/agri-store) | Real-time agri market insights — price tracking, live weather, AI advice, farmer forum | React, Node.js, MongoDB |
+| 🌾 [Smart Agriculture Market Tracker](https://github.com/chumarhassan/Web_Agriculture_Sector_Solution) | Real-time agri market insights — price tracking, live weather, AI advice, farmer forum | React, Node.js, MongoDB |
 | 🎙️ [Restaurant Voice Ordering System](https://github.com/chumarhassan/restaurant-voice-ordering-system) | AI voice + chat ordering assistant with a live kitchen dashboard | React, Node.js, ElevenLabs, GitHub Models |
-| 🧠 [AI Income Predictor](https://github.com/chumarhassan/AI-Income-Predictor) | ML income classifier with a Tkinter GUI and visual analytics | Python, Scikit-Learn, Tkinter |
+| 🧠 [AI Income Predictor](https://github.com/chumarhassan/Ai-Income-Predictor) | ML income classifier with a Tkinter GUI and visual analytics | Python, Scikit-Learn, Tkinter |
 | 🍴 [FeastFleet](https://github.com/chumarhassan/FeastFleet) | Food ordering platform with cart, checkout & JWT auth *(team project)* | React, Express, MongoDB |
-| 🌍 [SkyVoyager](https://github.com/chumarhassan/SkyVoyager) | Airplane booking system with live flight data & 3D/AR support | React, Node.js, MongoDB, Stripe |
+| 🌍 **SkyVoyager** | Airplane booking system with live flight data & 3D/AR support | React, Node.js, MongoDB, Stripe |
 | 🏥 [HospitaliaCare](https://github.com/chumarhassan/HospitaliaCare-Hospital-Appointment-Management-System) | Hospital appointment system with role-based access & dark theme | MERN, Material-UI |
 
 ### 🧪 Testing, Automation & DevOps
@@ -91,9 +83,9 @@
 
 ### 🔥 Streak & Achievements
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=chumarhassan&theme=radical&border_radius=5" height="150" />
-</div>
+<p align="center">
+  <a href="https://github.com/chumarhassan#js-contribution-activity-description"><img src="https://github-readme-stats-fast.vercel.app/api/streak?username=chumarhassan&theme=radical&disable_animations=true" width="495" alt="Umar Hassan’s GitHub streaks and total contributions. View the contribution calendar." /></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/chumarhassan?achievement=pull-shark&tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" height="60" alt="Pull Shark" /></a>
@@ -122,5 +114,5 @@
 <h3 align="center">⭐ Thanks for visiting! ⭐</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" alt="" />
 </p>
