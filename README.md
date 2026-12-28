@@ -1,7 +1,7 @@
 <a name="start"></a>
 
 <p align="center">
-  <a href="#testing-and-devops">
+  <a href="#user-content-testing-and-devops">
     <picture>
       <source media="(max-width: 640px)" srcset="./assets/profile-mobile.svg" />
       <img src="./assets/profile.svg" width="100%" alt="Umar Hassan · Full-stack developer · Test automation and DevOps. Explore my pipeline." />
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#testing-and-devops">Testing &amp; DevOps</a> &nbsp;·&nbsp; <a href="#client-work">Client work</a> &nbsp;·&nbsp; <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp; <a href="#activity">Activity</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></strong>
+  <strong><a href="#user-content-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content-testing-and-devops">Testing &amp; DevOps</a> &nbsp;·&nbsp; <a href="#user-content-client-work">Client work</a> &nbsp;·&nbsp; <a href="#user-content-toolkit">Toolkit</a> &nbsp;·&nbsp; <a href="#user-content-activity">Activity</a> &nbsp;·&nbsp; <a href="#user-content-contact">Contact</a></strong>
 </p>
 
 I build web and mobile apps, test them at the API and browser level, and automate releases with Docker and Jenkins. Right now I’m working on [**AgileMate**](https://github.com/chumarhassan/AgileMate), a Scrum assistant that turns daily updates into a summary of progress and blockers.
@@ -183,7 +183,7 @@ Choose an icon to see where I’ve used that tool.
   <a href="https://github.com/chumarhassan/Console-Based-RPG-A-DSA-Project-" title="C++ · Console RPG"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CPP.svg" width="48" height="48" alt="C++" /></a>
   <a href="https://github.com/chumarhassan/Oop-DataBase-Project-Expense-Tracker-" title="MySQL · Expense tracker"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MySQL-Dark.svg" width="48" height="48" alt="MySQL" /></a>
   <a href="https://github.com/chumarhassan/student-devops-app/blob/main/selenium/selenium.runner.js" title="Selenium · Browser checks"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Selenium.svg" width="48" height="48" alt="Selenium" /></a>
-  <a href="https://github.com/chumarhassan/dev.to-Cypress-Automation/blob/main/cypress/e2e/05_visual.cy.js" title="Cypress · Visual tests"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Dark.svg" width="48" height="48" alt="Cypress" /></a>
+  <a href="https://github.com/chumarhassan/dev.to-Cypress-Automation/blob/main/cypress/e2e/05_visual.cy.js" title="Cypress · Visual tests"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Cypress-Light.svg" width="48" height="48" alt="Cypress" /></a>
   <a href="https://github.com/chumarhassan/student-devops-app/blob/main/tests/app.test.js" title="Jest · API tests"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Jest.svg" width="48" height="48" alt="Jest" /></a>
   <a href="https://github.com/chumarhassan/chumarhassan/commits/main/" title="Git · Profile changes"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg" width="48" height="48" alt="Git" /></a>
   <a href="https://github.com/chumarhassan?tab=repositories" title="GitHub · Public repositories"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Github-Dark.svg" width="48" height="48" alt="GitHub" /></a>
@@ -237,5 +237,5 @@ Choose an icon to see where I’ve used that tool.
 I’m open to collaborating on full-stack apps, test automation and DevOps. [Email me](mailto:chumarhassan999@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/umar-hassan-ba35b2305).
 
 <p align="center">
-  <a href="#start">↑ Back to top</a> &nbsp; · &nbsp; <a href="https://github.com/chumarhassan?tab=repositories">All repositories ↗</a>
+  <a href="#user-content-start">↑ Back to top</a> &nbsp; · &nbsp; <a href="https://github.com/chumarhassan?tab=repositories">All repositories ↗</a>
 </p>
