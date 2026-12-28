@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="258" viewBox="0 0 600 258" role="img" aria-labelledby="title">
+  <title id="title">Umar Hassan · Full-stack developer · Test automation and DevOps</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#071426"/><stop offset="1" stop-color="#1b305c"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#77caff"/><stop offset=".5" stop-color="#62f3d2"/><stop offset="1" stop-color="#c4adff"/></linearGradient>
+    <style>
+      @media (prefers-reduced-motion:no-preference){
+        .beam {animation:flow 4s linear infinite}
+        @keyframes flow {to {stroke-dashoffset:-540}}
+      }
+    </style>
+  </defs>
+  <rect width="600" height="258" rx="20" fill="url(#bg)"/>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+    <text x="300" y="76" font-size="64" font-weight="700" letter-spacing="-2" fill="#f8fbff">Umar Hassan</text>
+    <text x="300" y="126" font-size="34" font-weight="600" fill="#c1e4ff">Full-stack developer</text>
+    <text x="300" y="168" font-size="29" fill="#b6c9e7">Test automation <tspan fill="#63e6d6"> · </tspan> DevOps</text>
+  </g>
+  <path d="M30 215H570" stroke="url(#line)" stroke-width="3"/>
+  <path class="beam" d="M30 215H570" stroke="white" stroke-width="4" stroke-dasharray="25 515" stroke-linecap="round"/>
+  <g fill="#0b1d38" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#77caff"><circle cx="120" cy="215" r="26"/><path d="M112 207L104 215L112 223M128 207L136 215L128 223M123 202L117 228"/></g>
+    <g stroke="#62f3d2"><circle cx="300" cy="215" r="26"/><path d="M288 215L296 223L313 206"/></g>
+    <g stroke="#c4adff"><circle cx="480" cy="215" r="26"/><path fill="none" d="M480 199L494 207V223L480 231L466 223V207ZM466 207L480 215L494 207M480 215V231"/></g>
+  </g>
+</svg>
