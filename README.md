@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Umar%20Hassan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Umar Hassan" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Umar%20Hassan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Umar Hassan"/>
 </p>
 
 <h3 align="center">Full-Stack Developer · Test Automation · DevOps</h3>
